@@ -1,0 +1,176 @@
+[{
+  "_id": {
+    "$oid": "693b44e1881a099d7b44048f"
+  },
+  "username": "108964",
+  "email": "a@gmail.com",
+  "password": "123456",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-12-11T22:25:37.935Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-15T22:17:10.032Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693b4773881a099d7b440497"
+  },
+  "username": "100000",
+  "email": "b@gmail.com",
+  "password": "$2b$10$C0Pa99Kwyim4sS07IzO0zuIvneu4BfB1qOMgZGQSlGrV6Y5O6yfba",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-12-11T22:36:35.073Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T22:36:35.073Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693c1fd3881a099d7b4404a2"
+  },
+  "username": "kk",
+  "email": "c@gmail.com",
+  "password": "$2b$10$5mJgP6N5f8lYQzXq7Qd7fOtJrQ2vD2J4m2QjYJ0mQkA7P8Lx9w8xW",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2025-12-12T13:59:47.151Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-15T21:31:35.926Z"
+  },
+  "__v": 0,
+  "resetPasswordExpire": {
+    "$date": "2025-12-15T21:46:35.923Z"
+  },
+  "resetPasswordToken": "75817ee7a5b09f99e0c23f6224731f9f12be48e6525dd342e37391c299ab289f"
+},
+{
+  "_id": {
+    "$oid": "693c5957881a099d7b4404af"
+  },
+  "username": "111111",
+  "email": "employee@gmail.com",
+  "password": "$2b$10$AyS7eK5FKmiQeuqgEmowEuNJ8GOvcvo/UgbSHswrpnGrn8Jfl.bmO",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2025-12-12T18:05:11.940Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-15T20:57:11.125Z"
+  },
+  "__v": 0,
+  "resetPasswordExpire": {
+    "$date": "2025-12-15T21:12:11.122Z"
+  },
+  "resetPasswordToken": "126bff8dcd629a1ebe6b369d3eb311f9b349bc9c8c04eb7147c24b5ecc53c923"
+},
+{
+  "_id": {
+    "$oid": "6940601fe376cec717d335e2"
+  },
+  "username": "Krushna2002",
+  "email": "krushna@gmail.com",
+  "password": "$2b$10$F7zEqS8z5CzY737P3/7BLOP3531JHCLBLp/ANBt3vaL2Zyly24kvW",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2025-12-15T19:23:11.672Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-15T21:03:57.802Z"
+  },
+  "__v": 0,
+  "resetPasswordExpire": {
+    "$date": "2025-12-15T21:18:57.801Z"
+  },
+  "resetPasswordToken": "c1be9a2b2f19445e3a3787d2d2344ef1b516648b5fc8fcf1c6c1e8e866ed69a0"
+},
+{
+  "_id": {
+    "$oid": "69407a10ab897b84ec85d4c9"
+  },
+  "username": "Admin123",
+  "email": "mnwgi@comfythings.com",
+  "password": "$2b$10$DtnNiGzs9jfHpO2qZHC0SOQwAhE/ef0rhVEQeS6KqaLjIgUJTLtVi",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2025-12-15T21:13:52.375Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-15T21:21:05.152Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69407d7785ce33eb51d0dd82"
+  },
+  "username": "Admin1234",
+  "email": "rlm1z@comfythings.com",
+  "password": "$2b$10$qkRxbifSe9xJIRH8XyM.7eovn5ZkblqTDjJrjZNu9e9fi.nTuBwvG",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-12-15T21:28:23.462Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-15T21:49:21.036Z"
+  },
+  "__v": 0,
+  "resetPasswordExpire": {
+    "$date": "2025-12-15T22:04:21.035Z"
+  },
+  "resetPasswordToken": "45fc4c4557463db8e09b1d2ba8ef0d940db0056c73a227b5c2106ba5c2388b8e"
+},
+{
+  "_id": {
+    "$oid": "6940844f05ef489e1be28667"
+  },
+  "username": "Ak131313",
+  "email": "ak@gmail.com",
+  "password": "$2b$10$.P8vrGqCzyFyeJDlJm94MOuVE7Z7zKPy4brsYOUekTknQAgeZROWe",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-12-15T21:57:35.783Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-15T22:00:08.090Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69431bfacbdecd625cc6dfc4"
+  },
+  "username": "Admin12345",
+  "email": "employee11@gmail.com",
+  "password": "$2b$10$bUlXg3SdMTULpcROiExnLOnh.cIRn6n9so1FzoT5wiEwVtjdzJPOi",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2025-12-17T21:09:14.842Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-17T21:09:14.842Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0207678915e0b77a431803"
+  },
+  "username": "Sandip2002",
+  "email": "s@gmail.com",
+  "password": "$2b$10$nIcvgsnUyYeiqSQPJICGXODJPbDC2K.jGwB9MVXZyzMtDtDNAptTq",
+  "role": "user",
+  "createdAt": {
+    "$date": "2026-05-11T16:44:23.279Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-11T16:44:23.279Z"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,322 @@
+[{
+  "_id": {
+    "$oid": "69432826afb08f8d719d6b97"
+  },
+  "firstName": "Sandip",
+  "lastName": "rathod",
+  "dateOfBirth": {
+    "$date": "2016-04-01T00:00:00.000Z"
+  },
+  "gender": "Male",
+  "maritalStatus": "Married",
+  "nationality": "07-Jun-1977",
+  "phone": "+1 (589) 304-3634",
+  "email": "s@gmail.com",
+  "tempAddress": "29-Oct-1999",
+  "permAddress": "26-Dec-1980",
+  "employeeId": "14-Jan-1999",
+  "jobTitle": "Fullstack Developer",
+  "department": "IT",
+  "supervisor": "IT",
+  "salary": 45,
+  "employmentType": "Contract",
+  "dateOfJoining": {
+    "$date": "2007-07-30T00:00:00.000Z"
+  },
+  "contractStart": null,
+  "contractEnd": null,
+  "emergencyName": "Sawyer Horn",
+  "emergencyRelation": "Spouse",
+  "emergencyPhone": "+1 (575) 116-3174",
+  "profilePicture": "1766008870563.jfif",
+  "idDocuments": "1766008870564.jfif",
+  "password": "$2b$10$fdK5hWcO2KPAQKA89S/9ROWOA61OAQOUi/7tk8gUifu1SqZ9M6h4m",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-12-17T22:01:10.591Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-11T20:34:27.506Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69445394555450dbf241d80f"
+  },
+  "firstName": "Sneha",
+  "lastName": "Meshram",
+  "dateOfBirth": {
+    "$date": "2027-01-01T00:00:00.000Z"
+  },
+  "gender": "Female",
+  "maritalStatus": "Single",
+  "nationality": "Indian",
+  "phone": "121212",
+  "email": "sm@gmail.com",
+  "tempAddress": "Pune",
+  "permAddress": "Amravati",
+  "employeeId": "109198",
+  "jobTitle": "Frontend Developer",
+  "department": "IT",
+  "supervisor": "Marketing",
+  "salary": 30000,
+  "employmentType": "Full-time",
+  "dateOfJoining": {
+    "$date": "2025-12-12T00:00:00.000Z"
+  },
+  "emergencyName": "xyz",
+  "emergencyRelation": "Spouse",
+  "emergencyPhone": "7066808147",
+  "profilePicture": "1766085636422.jfif",
+  "idDocuments": "1766085524591.pdf",
+  "password": "121212",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-12-18T19:18:44.668Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-11T19:04:57.678Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69447c66555450dbf241d827"
+  },
+  "firstName": "Naomi",
+  "lastName": "Woodard",
+  "dateOfBirth": {
+    "$date": "2012-07-02T00:00:00.000Z"
+  },
+  "gender": "Male",
+  "maritalStatus": "Married",
+  "nationality": "25-Oct-1997",
+  "phone": "+1 (504) 941-2538",
+  "email": "wetal@mailinator.com",
+  "tempAddress": "08-May-1979",
+  "permAddress": "22-Sep-2016",
+  "employeeId": "17-Jun-1994",
+  "jobTitle": "Frontend Developer",
+  "department": "IT",
+  "supervisor": "IT",
+  "salary": 32,
+  "employmentType": "Intern",
+  "dateOfJoining": {
+    "$date": "2022-12-25T00:00:00.000Z"
+  },
+  "emergencyName": "Kaitlin Beck",
+  "emergencyRelation": "Sibling",
+  "emergencyPhone": "+1 (635) 338-4439",
+  "profilePicture": "1766095974792.jfif",
+  "idDocuments": "1766095974798.jfif",
+  "password": "Pa$$w0rd!",
+  "role": "user",
+  "createdAt": {
+    "$date": "2025-12-18T22:12:54.874Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-18T22:12:54.874Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69447dca555450dbf241d837"
+  },
+  "firstName": "Kaseem",
+  "lastName": "Roach",
+  "dateOfBirth": {
+    "$date": "2019-09-15T00:00:00.000Z"
+  },
+  "gender": "Other",
+  "maritalStatus": "Divorced",
+  "nationality": "03-Nov-1999",
+  "phone": "+1 (903) 217-9665",
+  "email": "hyfywyjun@mailinator.com",
+  "tempAddress": "13-Oct-2004",
+  "permAddress": "20-Jun-1976",
+  "employeeId": "02-Aug-2014",
+  "jobTitle": "Frontend Developer",
+  "department": "Marketing",
+  "supervisor": "Marketing",
+  "salary": 9,
+  "employmentType": "Part-time",
+  "dateOfJoining": {
+    "$date": "2025-12-19T00:00:00.000Z"
+  },
+  "emergencyName": "Xenos Horton",
+  "emergencyRelation": "Sibling",
+  "emergencyPhone": "+1 (841) 816-2206",
+  "profilePicture": "1766096330902.jfif",
+  "idDocuments": "1766096330902.jfif",
+  "password": "123456",
+  "role": "staff",
+  "createdAt": {
+    "$date": "2025-12-18T22:18:50.919Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-18T22:18:50.919Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694957038096a931e08caade"
+  },
+  "firstName": "Krushna",
+  "lastName": "Madden",
+  "dateOfBirth": {
+    "$date": "2017-04-17T00:00:00.000Z"
+  },
+  "gender": "Male",
+  "maritalStatus": "Single",
+  "nationality": "20-Jul-2002",
+  "phone": "+1 (885) 674-4438",
+  "email": "kk@gmail.com",
+  "tempAddress": "12-Jul-2002",
+  "permAddress": "30-Jun-2007",
+  "employeeId": "30-Mar-1986",
+  "jobTitle": "Frontend Developer",
+  "department": "Designer",
+  "supervisor": "TL",
+  "salary": 65,
+  "employmentType": "Intern",
+  "dateOfJoining": {
+    "$date": "2016-03-16T00:00:00.000Z"
+  },
+  "emergencyName": "Elmo Casey",
+  "emergencyRelation": "Friend",
+  "emergencyPhone": "+1 (241) 427-5354",
+  "profilePicture": "1766414083164.jfif",
+  "idDocuments": "1766414083169.jfif",
+  "password": "$2b$10$07UYV8gwa4Id9PWNIq7s4OQkkyGeuoSXMkLjky8Rbusu3b7cbY.Fa",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2025-12-22T14:34:43.312Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-22T14:35:13.931Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69496dce8096a931e08caafd"
+  },
+  "firstName": "ee",
+  "lastName": "Obrien",
+  "dateOfBirth": {
+    "$date": "1976-03-14T00:00:00.000Z"
+  },
+  "gender": "Female",
+  "maritalStatus": "Single",
+  "nationality": "24-Feb-1975",
+  "phone": "+1 (509) 292-8904",
+  "email": "ss@gmail.com",
+  "tempAddress": "21-Feb-2016",
+  "permAddress": "22-Sep-2001",
+  "employeeId": "13-Feb-2020",
+  "jobTitle": "Fullstack Developer",
+  "department": "Marketing",
+  "supervisor": "Directer",
+  "salary": 26,
+  "employmentType": "Contract",
+  "dateOfJoining": {
+    "$date": "2020-11-30T00:00:00.000Z"
+  },
+  "emergencyName": "Veda Franco",
+  "emergencyRelation": "Friend",
+  "emergencyPhone": "+1 (122) 108-1517",
+  "profilePicture": "1766419918264.jfif",
+  "idDocuments": "1766419918270.jfif",
+  "password": "121212",
+  "role": "employee",
+  "createdAt": {
+    "$date": "2025-12-22T16:11:58.421Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-11T19:54:58.608Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a024062d3c0b15bd9ba7c94"
+  },
+  "firstName": "amruta",
+  "lastName": "Bender",
+  "dateOfBirth": {
+    "$date": "1988-11-23T00:00:00.000Z"
+  },
+  "gender": "Other",
+  "maritalStatus": "Married",
+  "nationality": "22-Dec-1997",
+  "phone": "+1 (713) 624-9969",
+  "email": "aaa@gmail.com",
+  "tempAddress": "06-Nov-1987",
+  "permAddress": "13-Mar-2026",
+  "employeeId": "08-Apr-1991",
+  "jobTitle": "Frontend Developer",
+  "department": "Designer",
+  "supervisor": "Directer",
+  "salary": 79,
+  "employmentType": "Intern",
+  "dateOfJoining": {
+    "$date": "1999-01-06T00:00:00.000Z"
+  },
+  "emergencyName": "Brynn Roman",
+  "emergencyRelation": "Parent",
+  "emergencyPhone": "+1 (858) 795-8179",
+  "profilePicture": "1778532450831.png",
+  "idDocuments": "1778532450837.png",
+  "password": "$2b$10$3dmnxxHQkbnIXYoxj0CEBuPyuAKhM3mjrBcPmrjuTl9LjMpIaP91K",
+  "role": "user",
+  "createdAt": {
+    "$date": "2026-05-11T20:47:30.960Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-11T20:47:30.960Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a04c0dc67703dcd62632f55"
+  },
+  "firstName": "Krushna",
+  "lastName": "Waghumbare",
+  "dateOfBirth": {
+    "$date": "2002-08-27T00:00:00.000Z"
+  },
+  "gender": "Male",
+  "maritalStatus": "Single",
+  "nationality": "18-Jul-1997",
+  "phone": "7020787143",
+  "email": "krushna27@gmail.com",
+  "tempAddress": "29-May-1981",
+  "permAddress": "18-Jun-2010",
+  "employeeId": "30-Jul-1974",
+  "jobTitle": "Fullstack Developer",
+  "department": "IT",
+  "supervisor": "Manager",
+  "salary": 57,
+  "employmentType": "Part-time",
+  "dateOfJoining": {
+    "$date": "1978-11-04T00:00:00.000Z"
+  },
+  "emergencyName": "Chava Adkins",
+  "emergencyRelation": "Spouse",
+  "emergencyPhone": "+1 (813) 228-8449",
+  "profilePicture": "1778696412569.png",
+  "idDocuments": "1778696412584.png",
+  "password": "$2b$10$mbvI3g/rSX9ZKUN3GWeKluxYZatgFdIGYeRJs.1jtB/P8WdRlGNUO",
+  "role": "user",
+  "createdAt": {
+    "$date": "2026-05-13T18:20:12.702Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-13T18:21:19.983Z"
+  },
+  "__v": 0
+}]

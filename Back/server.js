@@ -1,0 +1,37 @@
+process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
+
+require("dotenv").config();
+const express = require("express");
+const cors = require("cors");
+const connectDB = require("./config/db");
+const authRoutes = require("./routes/auth");
+
+// 🔹 ADD THIS
+const employeeRoutes = require("./routes/employeeRoutes");
+
+const app = express();
+connectDB(process.env.MONGO_URI);
+
+app.use(
+  cors({
+    origin: "http://localhost:5173",
+    credentials: true,
+  })
+);
+
+app.use(express.json());
+
+// 🔹 ADD THIS
+app.use("/uploads", express.static("uploads"));
+
+// routes
+app.use("/api/auth", authRoutes);
+
+// 🔹 ADD THIS
+app.use("/api/employees", employeeRoutes);
+
+// simple root
+app.get("/", (req, res) => res.send("API Running"));
+
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => console.log(`Server running on ${PORT}`));
