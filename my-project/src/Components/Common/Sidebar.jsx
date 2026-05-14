@@ -117,7 +117,46 @@ const Sidebar = ({ isOpen, setIsOpen, isMobile }) => {
                 )}
               </li> */}
 
-                 <li>
+               <Link to="/bookingdetails">
+                <li className="flex items-center gap-3 p-2 rounded hover:bg-gray-700">
+                  <FiUser />
+                  {isOpen && <span>Bookings</span>}
+                </li>
+              </Link>
+
+              <li>
+              <button
+                onClick={() => setSettingsDropdown(!settingsDropdown)}
+                className="flex items-center justify-between w-full p-2 rounded hover:bg-gray-700"
+              >
+                <div className="flex items-center gap-3">
+                  <FiSettings />
+                  {isOpen && <span>Services</span>}
+                </div>
+                {isOpen &&
+                  (settingsDropdown ? <FiChevronUp /> : <FiChevronDown />)}
+              </button>
+
+              {settingsDropdown && (
+                <ul className="ml-4 mt-1 space-y-1">
+                  <Link to="/adservices">
+                    <li className="flex items-center gap-3 p-2 rounded hover:bg-gray-600">
+                      <FiUser />
+                      {isOpen && <span>Add services</span>}
+                    </li>
+                  </Link>
+
+                  <Link to="/serviceslist">
+                    <li className="flex items-center gap-3 p-2 rounded hover:bg-gray-600">
+                      <FiSettings />
+                      {isOpen && <span>Services List</span>}
+                    </li>
+                  </Link>
+                </ul>
+              )}
+            </li>
+
+              {/* <li>
               <button
                 onClick={() => setSettingsDropdown(!settingsDropdown)}
                 className="flex items-center justify-between w-full p-2 rounded hover:bg-gray-700"
@@ -154,7 +193,7 @@ const Sidebar = ({ isOpen, setIsOpen, isMobile }) => {
                   </Link>
                 </ul>
               )}
-            </li>
+            </li> */}
 
 
              </>

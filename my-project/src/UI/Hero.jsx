@@ -1,5 +1,8 @@
 import { motion } from "framer-motion";
 import Testimonials from "./Testimonials";
+
+import herobg from  "../../public/photo-1502982720700-bfff97f2ecac.jfif";
+
 const Hero = () => {
   return (
     <>
@@ -12,7 +15,7 @@ const Hero = () => {
         className="absolute inset-0 bg-cover bg-center bg-fixed"
         style={{
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')",
+            `url('${herobg}')`,
         }}
         initial={{ scale: 1.1 }}
         animate={{ scale: 1 }}

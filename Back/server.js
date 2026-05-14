@@ -8,7 +8,8 @@ const authRoutes = require("./routes/auth");
 
 // 🔹 ADD THIS
 const employeeRoutes = require("./routes/employeeRoutes");
-
+const bookingRoutes = require("./routes/bookingRoutes");
+const serviceRoutes = require("./routes/serviceRoutes");
 const app = express();
 connectDB(process.env.MONGO_URI);
 
@@ -29,6 +30,9 @@ app.use("/api/auth", authRoutes);
 
 // 🔹 ADD THIS
 app.use("/api/employees", employeeRoutes);
+app.use("/api/bookings", bookingRoutes);
+app.use("/api/services", serviceRoutes);
+app.use("/uploads", express.static("uploads"));
 
 // simple root
 app.get("/", (req, res) => res.send("API Running"));

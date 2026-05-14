@@ -100,6 +100,9 @@ import Gallery from "./UI/Gallery";
 import Services from "./UI/Services";
 import Booking from "./UI/Booking";
 import PublicLayout from "./UI/MasterCompo/PublicLayout";
+import BookDetails from "./pages/admin/BookDetails";
+import AdminServices from "./pages/admin/AdminServices";
+import ServicesList from "./pages/admin/Serviceslist";
 
 {/* ---------- UI PART  END-------------------- */}
 
@@ -164,6 +167,9 @@ function App() {
                 <Route path="/add-employee" element={<AddEmployee />} />
                 <Route path="/employee-list" element={<Employeelist />} />
                 <Route path="/profile-settings" element={<ProfileSetting />} />
+                <Route path="/bookingdetails" element={<BookDetails />} />
+                <Route path="/adservices" element={<AdminServices />} />
+                <Route path="/serviceslist" element={<ServicesList />} />
               </Route>
             </Route>
 

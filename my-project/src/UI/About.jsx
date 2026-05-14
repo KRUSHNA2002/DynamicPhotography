@@ -1,5 +1,8 @@
 import { motion } from "framer-motion";
 import Testimonials from "./Testimonials";
+
+import aboutbg from  "../../public/premium_photo-1682097066897-209d0d9e9ae5.avif";
+
 const About = () => {
   return (
 
@@ -15,7 +18,7 @@ const About = () => {
             className="absolute w-full h-full"
             style={{
               background:
-                'url("https://plus.unsplash.com/premium_photo-1682097066897-209d0d9e9ae5?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") repeat',
+                `url(${aboutbg}) repeat`,
               backgroundSize: "cover",
               opacity: 0.2,
             }}
