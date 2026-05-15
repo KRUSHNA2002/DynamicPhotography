@@ -1,5 +1,9 @@
 import { motion } from "framer-motion";
 import Testimonials from "./Testimonials";
+import {Link} from "react-router-dom"
+
+import herobg from  "../../public/photo-1502982720700-bfff97f2ecac.jfif";
+
 const Hero = () => {
   return (
     <>
@@ -12,7 +16,7 @@ const Hero = () => {
         className="absolute inset-0 bg-cover bg-center bg-fixed"
         style={{
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')",
+            `url('${herobg}')`,
         }}
         initial={{ scale: 1.1 }}
         animate={{ scale: 1 }}
@@ -61,11 +65,11 @@ const Hero = () => {
             className="mt-8 flex flex-col md:flex-row gap-4 justify-center md:justify-start"
           >
             <button className="bg-gradient-to-r from-amber-500 to-yellow-400 text-black px-6 py-3 rounded-full font-semibold shadow-lg hover:scale-105 transition-transform duration-300">
-              View Portfolio
+              <Link to='/gallery'> View Gallery</Link>
             </button>
 
             <button className="border border-white px-6 py-3 rounded-full hover:bg-white/10 transition-colors duration-300">
-              Book Now
+             <Link to='/contact'> Book Now</Link>
             </button>
           </motion.div>
         </motion.div>

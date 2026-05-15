@@ -1,62 +1,49 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-
-const allPhotos = [
-  {
-    id: 1,
-    category: "Wedding",
-    image: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc",
-  },
-  {
-    id: 2,
-    category: "Pre-Wedding",
-    image: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486",
-  },
-  {
-    id: 3,
-    category: "Baby Shoot",
-    image: "https://images.unsplash.com/photo-1519741497674-611481863552",
-  },
-  {
-    id: 4,
-    category: "Model",
-    image: "https://images.unsplash.com/photo-1504593811423-6dd665756598",
-  },
-  {
-    id: 5,
-    category: "Wedding",
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330",
-  },
-  {
-    id: 6,
-    category: "Model",
-    image: "https://images.unsplash.com/photo-1517841905240-472988babdf9",
-  },
-];
-
-const categories = ["All", "Wedding", "Pre-Wedding", "Baby Shoot", "Model"];
+import axios from "axios";
 
 const Gallery = () => {
   const [selectedCategory, setSelectedCategory] = useState("All");
+  const [allPhotos, setallPhotos] = useState([]);
 
-  const filteredPhotos =
-    selectedCategory === "All"
-      ? allPhotos
-      : allPhotos.filter((photo) => photo.category === selectedCategory);
+  useEffect(() => {
+    const fetchGallery = async () => {
+      try {
+        const response = await axios.get("http://localhost:5000/api/gallery");
+        setallPhotos(response.data.data); 
+      } catch (err) {
+        console.error("Error fetching gallery:", err);
+      }
+    };
+
+    fetchGallery();
+  }, []);
+
+  const categories = ["All", ...new Set(allPhotos.map(item => item.category))];
+
+  const filteredPhotos = allPhotos
+    .filter(item => selectedCategory === "All" || item.category === selectedCategory)
+    .flatMap(item =>
+      item.gallerypics.map(img => ({
+        category: item.category,
+        image: `http://localhost:5000/${img}`,
+      }))
+    );
 
   return (
-    <section id="portfolio" className="relative bg-black text-white py-32 px-6 md:px-12 overflow-hidden">
+    <section
+      id="portfolio"
+      className="relative bg-black text-white py-32 px-6 md:px-12 overflow-hidden"
+    >
       {/* Heading */}
       <div className="text-center mb-16">
-        <p className="text-amber-400 uppercase tracking-[4px] mb-3">
-          Portfolio
-        </p>
+        <p className="text-amber-400 uppercase tracking-[4px] mb-3">Portfolio</p>
         <h2 className="text-3xl md:text-5xl font-bold">Our Work</h2>
       </div>
 
       {/* Category Tabs */}
       <div className="flex justify-center gap-6 mb-12 flex-wrap">
-        {categories.map((cat) => (
+        {categories.map(cat => (
           <button
             key={cat}
             onClick={() => setSelectedCategory(cat)}
@@ -74,9 +61,9 @@ const Gallery = () => {
       {/* Gallery Grid */}
       <div className="columns-1 sm:columns-2 md:columns-3 gap-6 space-y-6">
         <AnimatePresence>
-          {filteredPhotos.map((photo) => (
+          {filteredPhotos.map((photo, idx) => (
             <motion.div
-              key={photo.id}
+              key={idx}
               initial={{ opacity: 0, y: 50 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 50 }}

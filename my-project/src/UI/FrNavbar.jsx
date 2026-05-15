@@ -15,12 +15,11 @@ const FrNavbar = () => {
     
     {
       name: "More",
-      href: "/services",
+      href: "/more",
       dropdown: [
-        { name: "Web Design", href: "/services/web-design" },
-        { name: "App Development", href: "/services/app-development" },
-        { name: "SEO", href: "/services/seo" },
-        { name: "Branding", href: "/services/branding" },
+        { name: "blogs", href: "/blog" },
+        { name: "faq", href: "/faq" },
+        
       ],
     },
 
